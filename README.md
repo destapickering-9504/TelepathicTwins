@@ -4,11 +4,6 @@ A new project. Add a description, setup steps, and license as you go.
 
 ## Getting started
 
-Clone the repository and open this folder in your editor.
+Open this folder in your editor. After the repo is on GitHub, clone it elsewhere with your real URL, for example:
 
-```bash
-git clone https://github.com/YOUR_USERNAME/telepathic-twins.git
-cd telepathic-twins
-```
-
-Replace `YOUR_USERNAME` with your GitHub username after the remote is configured.
+`https://github.com/<your-username>/telepathic-twins.git`
